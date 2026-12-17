@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> clipflow-studio@1.0.0 test
+> node --test tests/*.test.mjs
+
+✔ corta 95 segundos em partes de 30 incluindo trecho final (0.822392ms)
+✔ recorta intervalo customizado e ignora sobra (0.10599ms)
+✔ rejeita intervalos inválidos e excesso de cortes (0.184438ms)
+✔ resoluções verticais, horizontais e quadradas (0.127523ms)
+✔ legendas SRT e VTT são interpretadas (0.328185ms)
+✔ ranking considera o silêncio (0.139651ms)
+✔ ZIP contém assinatura e dados de dois arquivos (0.600727ms)
+✔ Supabase: login, headers de autorização, histórico e rejeição de chave secreta (mock HTTP) (1.746367ms)
+✔ nomes de download não contêm caminhos (0.29809ms)
+✔ API local: importação, análise, cortes MP4 reais, legenda, marca-d’água, áudio e ZIP (2168.953617ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3305.401094
